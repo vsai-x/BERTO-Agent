@@ -116,7 +116,7 @@ if __name__ == "__main__":
     )
     print(json.dumps(outcome, indent=2))
 
-    print("\n--- Talking points for the interview ---")
+   
     print("1. HARD vs SOFT constraint changes the algorithm shape, not just")
     print("   a parameter: soft (greedy) optimizes a ratio and tolerates")
     print("   violations; hard requires per-step admission control -- you")
